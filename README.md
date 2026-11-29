@@ -47,12 +47,12 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 24 | 0 | 0 | 0 | 26 |
-| last60d | 2026-09-29 | 0 | 59 | 0 | 1 | 0 | 76 |
-| 90d | 2026-08-30 | 0 | 64 | 0 | 1 | 0 | 79 |
-| last180d | 2026-06-01 | 2 | 77 | 0 | 2 | 0 | 105 |
-| 360d | 2025-12-03 | 3 | 87 | 1 | 2 | 0 | 119 |
-| last720d | 2024-12-08 | 5 | 107 | 1 | 8 | 0 | 166 |
+| 30d | 2026-10-30 | 0 | 24 | 0 | 0 | 0 | 17 |
+| last60d | 2026-09-30 | 0 | 59 | 0 | 1 | 0 | 69 |
+| 90d | 2026-08-31 | 0 | 64 | 0 | 1 | 0 | 79 |
+| last180d | 2026-06-02 | 2 | 77 | 0 | 2 | 0 | 105 |
+| 360d | 2025-12-04 | 3 | 87 | 1 | 2 | 0 | 119 |
+| last720d | 2024-12-09 | 5 | 107 | 1 | 8 | 0 | 166 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for vscli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:39:11Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:51:08Z._
