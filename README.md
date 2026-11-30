@@ -21,7 +21,7 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 | Rust | 2,495 | 45 | 391 | 16 |
 | Toml | 72 | 6 | 6 | 3 |
 | Json | 7 | 0 | 0 | 1 |
-| Markdown | 0 | 233 | 94 | 1 |
+| Markdown | 0 | 245 | 94 | 1 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.3` (2026-08-09)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 214 · **Open PRs**: 1 · **Closed issues**: 25 · **Open issues**: 2 · **Commits**: 449
+- **Releases**: 24 · **Merged PRs**: 215 · **Open PRs**: 1 · **Closed issues**: 25 · **Open issues**: 2 · **Commits**: 451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 24 | 0 | 0 | 0 | 17 |
-| last60d | 2026-09-30 | 0 | 59 | 0 | 1 | 0 | 69 |
-| 90d | 2026-08-31 | 0 | 64 | 0 | 1 | 0 | 79 |
-| last180d | 2026-06-02 | 2 | 77 | 0 | 2 | 0 | 105 |
-| 360d | 2025-12-04 | 3 | 87 | 1 | 2 | 0 | 119 |
-| last720d | 2024-12-09 | 5 | 107 | 1 | 8 | 0 | 166 |
+| 30d | 2026-10-31 | 0 | 22 | 0 | 0 | 0 | 19 |
+| last60d | 2026-10-01 | 0 | 60 | 0 | 1 | 0 | 71 |
+| 90d | 2026-09-01 | 0 | 65 | 0 | 1 | 0 | 81 |
+| last180d | 2026-06-03 | 2 | 78 | 0 | 2 | 0 | 107 |
+| 360d | 2025-12-05 | 3 | 88 | 1 | 2 | 0 | 121 |
+| last720d | 2024-12-10 | 5 | 108 | 1 | 8 | 0 | 168 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for vscli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:51:08Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:17:02Z._
