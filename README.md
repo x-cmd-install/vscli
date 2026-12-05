@@ -32,7 +32,7 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.3` (2026-08-09)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 216 · **Open PRs**: 2 · **Closed issues**: 25 · **Open issues**: 2 · **Commits**: 452
+- **Releases**: 24 · **Merged PRs**: 218 · **Open PRs**: 2 · **Closed issues**: 25 · **Open issues**: 2 · **Commits**: 454
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 18 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 57 | 1 | 1 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 64 | 1 | 1 | 0 | 0 |
-| last180d | 2026-06-07 | 2 | 79 | 1 | 2 | 0 | 0 |
-| 360d | 2025-12-09 | 3 | 89 | 2 | 2 | 0 | 0 |
-| last720d | 2024-12-14 | 5 | 108 | 2 | 8 | 0 | 169 |
+| 30d | 2026-11-05 | 0 | 20 | 1 | 0 | 0 | 22 |
+| last60d | 2026-10-06 | 0 | 58 | 1 | 1 | 0 | 74 |
+| 90d | 2026-09-06 | 0 | 66 | 1 | 1 | 0 | 84 |
+| last180d | 2026-06-08 | 2 | 81 | 1 | 2 | 0 | 110 |
+| 360d | 2025-12-10 | 3 | 91 | 2 | 2 | 0 | 124 |
+| last720d | 2024-12-15 | 5 | 110 | 2 | 8 | 0 | 171 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for vscli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:39:40Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:43:07Z._
