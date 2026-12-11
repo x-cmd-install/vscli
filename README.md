@@ -32,7 +32,7 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.3` (2026-08-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 224 · **Open PRs**: 4 · **Closed issues**: 25 · **Open issues**: 2 · **Commits**: 460
+- **Releases**: 24 · **Merged PRs**: 226 · **Open PRs**: 4 · **Closed issues**: 25 · **Open issues**: 2 · **Commits**: 462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 23 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 59 | 3 | 1 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 72 | 3 | 1 | 0 | 0 |
-| last180d | 2026-06-13 | 2 | 87 | 3 | 2 | 0 | 0 |
-| 360d | 2025-12-15 | 3 | 97 | 4 | 2 | 0 | 0 |
-| last720d | 2024-12-20 | 5 | 116 | 4 | 8 | 0 | 177 |
+| 30d | 2026-11-11 | 0 | 25 | 3 | 0 | 0 | 27 |
+| last60d | 2026-10-12 | 0 | 59 | 3 | 1 | 0 | 67 |
+| 90d | 2026-09-12 | 0 | 74 | 3 | 1 | 0 | 92 |
+| last180d | 2026-06-14 | 2 | 89 | 3 | 2 | 0 | 118 |
+| 360d | 2025-12-16 | 3 | 99 | 4 | 2 | 0 | 132 |
+| last720d | 2024-12-21 | 5 | 118 | 4 | 8 | 0 | 179 |
 
 ## Release assets
 
@@ -65,6 +65,14 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 | [vscli-x86_64-pc-windows-msvc.zip](https://github.com/michidk/vscli/releases/download/v1.3.3/vscli-x86_64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
 | [vscli-x86_64-unknown-linux-musl.tar.gz](https://github.com/michidk/vscli/releases/download/v1.3.3/vscli-x86_64-unknown-linux-musl.tar.gz) | 2.3 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/vscli). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.3.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for vscli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vscli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +82,4 @@ Install metadata for vscli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:10:07Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:02:52Z._
