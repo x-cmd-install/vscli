@@ -37,7 +37,7 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 457 · **Forks**: 12 · **Open issues**: 27 · **Contributors**: 10
+- **Stars**: 457 · **Forks**: 13 · **Open issues**: 27 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,574** lines of code across **21** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 31 | 2 | 0 | 0 | 30 |
-| last60d | 2026-10-23 | 0 | 68 | 2 | 1 | 0 | 55 |
-| 90d | 2026-09-23 | 0 | 87 | 2 | 1 | 0 | 104 |
-| last180d | 2026-06-25 | 2 | 103 | 2 | 2 | 0 | 133 |
-| 360d | 2025-12-27 | 3 | 114 | 3 | 2 | 0 | 147 |
-| last720d | 2025-01-01 | 5 | 133 | 3 | 8 | 0 | 194 |
+| 30d | 2026-11-23 | 0 | 29 | 2 | 0 | 0 | 30 |
+| last60d | 2026-10-24 | 0 | 64 | 2 | 1 | 0 | 55 |
+| 90d | 2026-09-24 | 0 | 87 | 2 | 1 | 0 | 104 |
+| last180d | 2026-06-26 | 2 | 103 | 2 | 2 | 0 | 133 |
+| 360d | 2025-12-28 | 3 | 114 | 3 | 2 | 0 | 147 |
+| last720d | 2025-01-02 | 5 | 133 | 3 | 8 | 0 | 194 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for vscli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:06Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:25Z._
