@@ -1,0 +1,115 @@
+about:
+  description: "A CLI/TUI that simplifies launching VSCode projects, with a focus on dev containers"
+  license: MIT
+  homepage: https://crates.io/crates/vscli
+  head: a1bdb45
+  archived: false
+  latestVersion: "v1.3.3"
+  latestRelease: "v1.3.3"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:20:37Z
+timeline:
+  created: 2023-03-04
+  lastCommit: 2027-01-02
+  lastVersion: 2026-08-09
+  lastRelease: 2026-08-09
+  lastPrerelease: 
+popularity:
+  star: 458
+  watcher: 3
+  fork: 13
+  release: 24
+  contributor: 10
+  pullRequest: 328
+  issue: 27
+language:
+  Rust: 98481
+totalBytes: 98481
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 37
+    openPR: 1
+    closedIssue: 0
+    openIssue: 0
+    commit: 37
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 56
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 58
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 95
+    openPR: 2
+    closedIssue: 1
+    openIssue: 0
+    commit: 110
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 115
+    openPR: 2
+    closedIssue: 2
+    openIssue: 0
+    commit: 145
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 126
+    openPR: 3
+    closedIssue: 2
+    openIssue: 0
+    commit: 159
+  last720d:
+    since: 2025-01-12
+    release: 5
+    mergedPR: 142
+    openPR: 3
+    closedIssue: 8
+    openIssue: 0
+    commit: 201
+total:
+  release: 24
+  mergedPR: 253
+  openPR: 3
+  closedIssue: 25
+  openIssue: 2
+  commit: 489
+---
+path: /home/runner/.x-repo/github.com/michidk/vscli
+collectedAt: 2027-01-02T07:20:37Z
+loc:
+  Rust:
+    code: 2495
+    comments: 45
+    blanks: 391
+    files: 16
+  Toml:
+    code: 72
+    comments: 7
+    blanks: 6
+    files: 3
+  Json:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 245
+    blanks: 94
+    files: 1
+total:
+  code: 2574
+  comments: 457
+  blanks: 501
+  files: 21
+---
+
+---
